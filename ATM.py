@@ -58,4 +58,8 @@ def withdraw(balance):
         print("Thank you for using our bank!")
 pin_code = 9673
 balance = 2000
-options()
+pin_check = int(input("Enter your PIN: "))
+if pin_check == pin_code:
+    options()
+else:
+    print("Your PIN code is incorrect.")
