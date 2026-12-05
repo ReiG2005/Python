@@ -1,8 +1,10 @@
 import random
 import time
+
 goal_count_user = 0
 goal_count_cpu = 0
-directions = ["l", "m", "r",]
+directions = ["l", "m", "r"]            # l is for left, m is for middle and r is for right
+
 def player_shooting():
     time.sleep(1)
     global goal_count_user
