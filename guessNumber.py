@@ -35,7 +35,7 @@ def option50():
     time.sleep(2)
     if user == random_num:
         print(f"Correct! The number was {random_num}\n")
-        points += 1
+        points += 10
         print(f"\nYou have {points} points")
     else:
         print(f"Wrong! The number was {random_num}")
@@ -59,7 +59,7 @@ def option100():
     time.sleep(2)
     if user == random_num:
         print(f"Correct! The number was {random_num}\n")
-        points += 1
+        points += 25
         print(f"\nYou have {points} points")
     else:
         print(f"Wrong! The number was {random_num}")
@@ -83,7 +83,7 @@ def option150():
     time.sleep(2)
     if user == random_num:
         print(f"Correct! The number was {random_num}\n")
-        points += 1
+        points += 50
         print(f"\nYou have {points} points")
     else:
         print(f"Wrong! The number was {random_num}")
@@ -107,7 +107,7 @@ def option200():
     time.sleep(2)
     if user == random_num:
         print(f"Correct! The number was {random_num}\n")
-        points += 1
+        points += 100
         print(f"\nYou have {points} points")
     else:
         print(f"Wrong! The number was {random_num}")
